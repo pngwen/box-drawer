@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Box Drawer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <div class="toolbar" role="toolbar" aria-label="Drawing tools">
+        <button
+          class="tool-button is-active"
+          type="button"
+          data-shape="rectangle"
+          aria-pressed="true"
+        >
+          <canvas
+            class="tool-icon"
+            data-shape-icon="rectangle"
+            width="48"
+            height="32"
+            aria-hidden="true"
+          ></canvas>
+          <span>Rectangle</span>
+        </button>
+        <button
+          class="tool-button"
+          type="button"
+          data-shape="circle"
+          aria-pressed="false"
+        >
+          <canvas
+            class="tool-icon"
+            data-shape-icon="circle"
+            width="48"
+            height="32"
+            aria-hidden="true"
+          ></canvas>
+          <span>Circle</span>
+        </button>
+        <button
+          class="tool-button"
+          type="button"
+          data-shape="triangle"
+          aria-pressed="false"
+        >
+          <canvas
+            class="tool-icon"
+            data-shape-icon="triangle"
+            width="48"
+            height="32"
+            aria-hidden="true"
+          ></canvas>
+          <span>Triangle</span>
+        </button>
+        <button
+          class="tool-button"
+          type="button"
+          data-shape="line"
+          aria-pressed="false"
+        >
+          <canvas
+            class="tool-icon"
+            data-shape-icon="line"
+            width="48"
+            height="32"
+            aria-hidden="true"
+          ></canvas>
+          <span>Line</span>
+        </button>
+        <button id="clear-button" class="action-button" type="button">
+          Clear
+        </button>
+        <button
+          id="export-button"
+          class="action-button export-button"
+          type="button"
+        >
+          Export PNG
+        </button>
+      </div>
+
+      <div class="canvas-container">
+        <canvas
+          id="drawing-canvas"
+          width="800"
+          height="500"
+          aria-label="Drawing canvas"
+        >
+          Your browser does not support HTML canvas.
+        </canvas>
+      </div>
+    </main>
+    <script src="renderer.js"></script>
+  </body>
+</html>

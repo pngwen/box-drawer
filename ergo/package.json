@@ -1,0 +1,16 @@
+{
+  "name": "box_drawer",
+  "version": "1.0.0",
+  "description": "Draw boxes by defining their opposite corners.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^45.7.0"
+  }
+}
